@@ -1,66 +1,66 @@
 [[Geant4]]
 arch = "aarch64"
-git-tree-sha1 = "dab13867e915d950a241b9408199c91b5ac55220"
+git-tree-sha1 = "17fdb15d1329e3302e03442a637e40aa38e79e9e"
 os = "macos"
 
     [[Geant4.download]]
-    sha256 = "aa00be0ef72e463428d5b72cef5ad158b333c1fcecb4cbde9cbe92b84a7fd3c3"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "7ec8e1904282abedfa0b24616ef207a08378c66e7e83b50683a5ff70661fdc9a"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.aarch64-apple-darwin.tar.gz"
 [[Geant4]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "85ef402a47bc0b25b1bbbddda9d83a1051f34c6c"
+git-tree-sha1 = "db03c7083f28c1beef2ff812b8ce6476b783e244"
 libc = "glibc"
 os = "linux"
 
     [[Geant4.download]]
-    sha256 = "ef51fff35566e49f3e7088b212bb32b203e70de6e323573bec3942ddc7d5dee0"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "0ed12976afb353945c2d3542dddd6c43521690f6ed38bc7ef717b50457cf8a99"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[Geant4]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "54ef5b1c1c6dc57924ddb3db6bc23acfb5536017"
+git-tree-sha1 = "d744f499a24801bc632fc43afda2d4f30803b417"
 libc = "glibc"
 os = "linux"
 
     [[Geant4.download]]
-    sha256 = "a781d718908234b65e694355166d46661052a87d856aeb631c347bd242807554"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "5fe9d9618d6357aa82dadf07eed3349b450af864af9531934e2803762cdde0ab"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Geant4]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1cea92b5e47df0c841295ba51916f9b506e76a48"
+git-tree-sha1 = "b2e213902c6981ebac540ad3366d87693aa23aad"
 libc = "glibc"
 os = "linux"
 
     [[Geant4.download]]
-    sha256 = "90c3b5d8900f396febf41d791787d8a3ae1be37f928a351e169843f5ac3a7ab2"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "58a9c75556415abec55fea73ec57eb62a3aa23dac5d4c19af5a5f425b35ec047"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[Geant4]]
 arch = "x86_64"
-git-tree-sha1 = "4c993aeb7b0a2dd3043d5df507ec759bd5751973"
+git-tree-sha1 = "50b95ccde1c62e68f2e3f8cf1cf45d36faa071ab"
 os = "macos"
 
     [[Geant4.download]]
-    sha256 = "b0bd9daba76f3959e0d812acf627cc0f8270ca397c8ed2e6815d5cbcb1b2281d"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "8a226e23272e76f1d4d7334d79288c6ea80f76884b1f038a2e4805b58a3a5a67"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.x86_64-apple-darwin.tar.gz"
 [[Geant4]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ce912e6d316dde2fa4ffe0e3ba28061c14783ea3"
+git-tree-sha1 = "a8c01a1a9351504c2e5d2503f2532c09ad01f575"
 libc = "glibc"
 os = "linux"
 
     [[Geant4.download]]
-    sha256 = "58b7ed9ebecf1385098268765cf1e1018246dae2733bd9b96a51d34836ba7085"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "5776da72caee55a25d3621bc002dc2876539c9b4104791e636d856d86846d226"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[Geant4]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ef21da7c4bd430225a252d5fef869093c81960a5"
+git-tree-sha1 = "421186d82f3db23eab91a0f2a4941442774a8d33"
 os = "windows"
 
     [[Geant4.download]]
-    sha256 = "b79e00152829019cfb7aa8df72eaaa98d12932be42b50d85bd7a632e40cb6b71"
-    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.4.1+0/Geant4.v11.4.1.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "66e01eb432dddf4725b5ad51ab093f1c63c962cc8aa5f767150144fcdf61d35c"
+    url = "https://github.com/JuliaBinaryWrappers/Geant4_jll.jl/releases/download/Geant4-v11.5.0+0/Geant4.v11.5.0.x86_64-w64-mingw32-cxx11.tar.gz"

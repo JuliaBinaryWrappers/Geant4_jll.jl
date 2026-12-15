@@ -7,73 +7,44 @@ using Libglvnd_jll
 using Xerces_jll
 using Zlib_jll
 JLLWrappers.@generate_wrapper_header("Geant4")
-JLLWrappers.@declare_file_product(data_dir)
-JLLWrappers.@declare_library_product(libG4Analysis, "@rpath/libG4analysis.dylib")
-JLLWrappers.@declare_library_product(libG4CLHEP, "@rpath/libG4clhep.dylib")
-JLLWrappers.@declare_library_product(libG4Digits, "@rpath/libG4digits_hits.dylib")
-JLLWrappers.@declare_library_product(libG4ErrorPropagation, "@rpath/libG4error_propagation.dylib")
-JLLWrappers.@declare_library_product(libG4Event, "@rpath/libG4event.dylib")
+JLLWrappers.@declare_library_product(libG4visManagement, "@rpath/libG4vis_management.dylib")
 JLLWrappers.@declare_library_product(libG4FR, "@rpath/libG4FR.dylib")
-JLLWrappers.@declare_library_product(libG4GDML, "@rpath/libG4gdml.dylib")
-JLLWrappers.@declare_library_product(libG4GeomText, "@rpath/libG4geomtext.dylib")
-JLLWrappers.@declare_library_product(libG4Geometry, "@rpath/libG4geometry.dylib")
-JLLWrappers.@declare_library_product(libG4Global, "@rpath/libG4global.dylib")
+JLLWrappers.@declare_library_product(libG4Event, "@rpath/libG4event.dylib")
+JLLWrappers.@declare_library_product(libG4Analysis, "@rpath/libG4analysis.dylib")
+JLLWrappers.@declare_library_product(libG4Digits, "@rpath/libG4digits_hits.dylib")
+JLLWrappers.@declare_library_product(libG4Run, "@rpath/libG4run.dylib")
+JLLWrappers.@declare_library_product(libG4CLHEP, "@rpath/libG4clhep.dylib")
+JLLWrappers.@declare_library_product(libG4Mocren, "@rpath/libG4GMocren.dylib")
+JLLWrappers.@declare_library_product(libG4Particles, "@rpath/libG4particles.dylib")
 JLLWrappers.@declare_library_product(libG4Graphics, "@rpath/libG4graphics_reps.dylib")
-JLLWrappers.@declare_library_product(libG4Intercoms, "@rpath/libG4intercoms.dylib")
+JLLWrappers.@declare_library_product(libG4Geometry, "@rpath/libG4geometry.dylib")
+JLLWrappers.@declare_library_product(libG4Modeling, "@rpath/libG4modeling.dylib")
 JLLWrappers.@declare_library_product(libG4Interfaces, "@rpath/libG4interfaces.dylib")
 JLLWrappers.@declare_library_product(libG4MCTruth, "@rpath/libG4mctruth.dylib")
-JLLWrappers.@declare_library_product(libG4Material, "@rpath/libG4materials.dylib")
-JLLWrappers.@declare_library_product(libG4Mocren, "@rpath/libG4GMocren.dylib")
-JLLWrappers.@declare_library_product(libG4Modeling, "@rpath/libG4modeling.dylib")
+JLLWrappers.@declare_library_product(libG4GeomText, "@rpath/libG4geomtext.dylib")
+JLLWrappers.@declare_library_product(libG4GDML, "@rpath/libG4gdml.dylib")
+JLLWrappers.@declare_library_product(libG4Track, "@rpath/libG4track.dylib")
+JLLWrappers.@declare_library_product(libG4ErrorPropagation, "@rpath/libG4error_propagation.dylib")
 JLLWrappers.@declare_library_product(libG4ParModels, "@rpath/libG4parmodels.dylib")
-JLLWrappers.@declare_library_product(libG4Particles, "@rpath/libG4particles.dylib")
+JLLWrappers.@declare_library_product(libG4Material, "@rpath/libG4materials.dylib")
 JLLWrappers.@declare_library_product(libG4PhysicsLists, "@rpath/libG4physicslists.dylib")
+JLLWrappers.@declare_library_product(libG4VRML, "@rpath/libG4VRML.dylib")
+JLLWrappers.@declare_library_product(libG4Readout, "@rpath/libG4readout.dylib")
+JLLWrappers.@declare_library_product(libG4RayTracer, "@rpath/libG4RayTracer.dylib")
+JLLWrappers.@declare_library_product(libG4Tree, "@rpath/libG4Tree.dylib")
 JLLWrappers.@declare_library_product(libG4Processes_core, "@rpath/libG4processes_core.dylib")
 JLLWrappers.@declare_library_product(libG4Processes_hadronic, "@rpath/libG4processes_hadronic.dylib")
-JLLWrappers.@declare_library_product(libG4Ptl, "@rpath/libG4ptl.3.dylib")
-JLLWrappers.@declare_library_product(libG4RayTracer, "@rpath/libG4RayTracer.dylib")
-JLLWrappers.@declare_library_product(libG4Readout, "@rpath/libG4readout.dylib")
-JLLWrappers.@declare_library_product(libG4Run, "@rpath/libG4run.dylib")
-JLLWrappers.@declare_library_product(libG4ToolsSG, "@rpath/libG4ToolsSG.dylib")
-JLLWrappers.@declare_library_product(libG4Track, "@rpath/libG4track.dylib")
+JLLWrappers.@declare_library_product(libG4Global, "@rpath/libG4global.dylib")
 JLLWrappers.@declare_library_product(libG4Tracking, "@rpath/libG4tracking.dylib")
-JLLWrappers.@declare_library_product(libG4Tree, "@rpath/libG4Tree.dylib")
-JLLWrappers.@declare_library_product(libG4VRML, "@rpath/libG4VRML.dylib")
-JLLWrappers.@declare_library_product(libG4visManagement, "@rpath/libG4vis_management.dylib")
+JLLWrappers.@declare_library_product(libG4Intercoms, "@rpath/libG4intercoms.dylib")
+JLLWrappers.@declare_library_product(libG4Ptl, "@rpath/libG4ptl.3.dylib")
+JLLWrappers.@declare_library_product(libG4ToolsSG, "@rpath/libG4ToolsSG.dylib")
+JLLWrappers.@declare_file_product(data_dir)
 function __init__()
     JLLWrappers.@generate_init_header(Expat_jll, Xorg_libXmu_jll, Libglvnd_jll, Xerces_jll, Zlib_jll)
-    JLLWrappers.@init_file_product(
-        data_dir,
-        "share/Geant4/data",
-    )
-
     JLLWrappers.@init_library_product(
-        libG4Analysis,
-        "lib/libG4analysis.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4CLHEP,
-        "lib/libG4clhep.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4Digits,
-        "lib/libG4digits_hits.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4ErrorPropagation,
-        "lib/libG4error_propagation.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4Event,
-        "lib/libG4event.dylib",
+        libG4visManagement,
+        "lib/libG4vis_management.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -84,26 +55,44 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libG4GDML,
-        "lib/libG4gdml.dylib",
+        libG4Event,
+        "lib/libG4event.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4GeomText,
-        "lib/libG4geomtext.dylib",
+        libG4Analysis,
+        "lib/libG4analysis.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4Geometry,
-        "lib/libG4geometry.dylib",
+        libG4Digits,
+        "lib/libG4digits_hits.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4Global,
-        "lib/libG4global.dylib",
+        libG4Run,
+        "lib/libG4run.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4CLHEP,
+        "lib/libG4clhep.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4Mocren,
+        "lib/libG4GMocren.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4Particles,
+        "lib/libG4particles.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -114,8 +103,14 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libG4Intercoms,
-        "lib/libG4intercoms.dylib",
+        libG4Geometry,
+        "lib/libG4geometry.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4Modeling,
+        "lib/libG4modeling.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -132,20 +127,26 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libG4Material,
-        "lib/libG4materials.dylib",
+        libG4GeomText,
+        "lib/libG4geomtext.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4Mocren,
-        "lib/libG4GMocren.dylib",
+        libG4GDML,
+        "lib/libG4gdml.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4Modeling,
-        "lib/libG4modeling.dylib",
+        libG4Track,
+        "lib/libG4track.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4ErrorPropagation,
+        "lib/libG4error_propagation.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -156,14 +157,38 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libG4Particles,
-        "lib/libG4particles.dylib",
+        libG4Material,
+        "lib/libG4materials.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libG4PhysicsLists,
         "lib/libG4physicslists.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4VRML,
+        "lib/libG4VRML.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4Readout,
+        "lib/libG4readout.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4RayTracer,
+        "lib/libG4RayTracer.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libG4Tree,
+        "lib/libG4Tree.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -180,38 +205,8 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libG4Ptl,
-        "lib/libG4ptl.3.0.0.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4RayTracer,
-        "lib/libG4RayTracer.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4Readout,
-        "lib/libG4readout.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4Run,
-        "lib/libG4run.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4ToolsSG,
-        "lib/libG4ToolsSG.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libG4Track,
-        "lib/libG4track.dylib",
+        libG4Global,
+        "lib/libG4global.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -222,21 +217,26 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libG4Tree,
-        "lib/libG4Tree.dylib",
+        libG4Intercoms,
+        "lib/libG4intercoms.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4VRML,
-        "lib/libG4VRML.dylib",
+        libG4Ptl,
+        "lib/libG4ptl.3.0.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libG4visManagement,
-        "lib/libG4vis_management.dylib",
+        libG4ToolsSG,
+        "lib/libG4ToolsSG.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_file_product(
+        data_dir,
+        "share/Geant4/data",
     )
 
     JLLWrappers.@generate_init_footer()
